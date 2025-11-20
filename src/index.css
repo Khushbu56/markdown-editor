@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg: #ffffff }
+
+html, body, #root { height: 100%; }
+
+.prose pre { overflow: auto; }
+
+.btn {
+  @apply px-3 py-1 rounded shadow-sm border bg-gray-100 dark:bg-slate-700;
+}
+.markdown-body p {
+  white-space: pre-wrap;
+}
+
